@@ -1,0 +1,7 @@
+{
+  "name": "Bit Voice Recorder",
+  "description": "Bit Voice Recorder - A simple and reliable web-based application for long-duration audio recording, playable and manageable directly in your browser. Ideal for lectures, meetings, and personal memos.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}

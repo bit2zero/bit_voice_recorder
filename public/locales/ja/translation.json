@@ -1,0 +1,60 @@
+{
+  "app_name": "Bit Voice Recorder",
+  "app_tagline": "シンプルで信頼性の高い音声録音",
+  "permission_prompt": {
+    "title_required": "マイクロフォンへのアクセスが必要です",
+    "title_allow": "マイクロフォンの使用を許可してください",
+    "title_checking": "マイクロフォンの状態を確認中...",
+    "error_occurred": "エラーが発生しました:",
+    "message_denied": "録音機能を使用するには、マイクロフォンへのアクセスを許可する必要があります。",
+    "steps": "手順：",
+    "step1_browser_icon": "ブラウザのアドレスバーにあるマイクアイコンをクリック",
+    "step2_select_allow": "「許可」または「Allow」を選択",
+    "step3_reload_retry": "ページを再読み込みして再試行",
+    "message_prompt": "音声録音を開始するには、マイクロフォンの使用を許可してください。",
+    "message_click_button": "下のボタンをクリックすると、ブラウザからアクセス許可を求められます。",
+    "button_checking": "確認中...",
+    "button_check_settings": "設定を確認",
+    "button_allow_microphone": "マイクロフォンを許可",
+    "button_retry": "再試行",
+    "troubleshooting_title": "トラブルシューティング",
+    "browser_chrome": "Chrome:",
+    "browser_firefox": "Firefox:",
+    "browser_safari": "Safari:",
+    "browser_edge": "Edge:",
+    "instruction_chrome": "アドレスバー左端の🔒または🎙️アイコンをクリック",
+    "instruction_firefox": "アドレスバー左端のアイコンから「サイト情報」を選択",
+    "instruction_safari": "アドレスバー左端のアイコンから「このWebサイトの設定」を選択",
+    "instruction_edge": "アドレスバー左端の🔒アイコンをクリック",
+    "or_browser_settings": "または、ブラウザの設定画面から当サイトの権限を変更してください。"
+  },
+  "error_messages": {
+    "aud_01_001": "マイクロフォンへのアクセスが拒否されました。",
+    "aud_01_002": "マイクロフォンが見つかりません。",
+    "sys_05_001": "お使いのブラウザは音声録音をサポートしていません。",
+    "unknown_error": "不明なエラーが発生しました"
+  },
+  "recorder": {
+    "title": "Voice Recorder",
+    "button_record": "録音",
+    "button_resume": "再開",
+    "button_pause": "一時停止",
+    "button_stop": "停止",
+    "status_paused": "一時停止中",
+    "status_recording": "録音中",
+    "status_ready": "録音準備完了"
+  },
+  "recording_list": {
+    "title": "録音済みファイル",
+    "loading": "録音を読み込み中...",
+    "no_recordings_yet": "まだ録音はありません",
+    "start_recording_prompt": "録音を開始して、ここにオーディオファイルを表示してください",
+    "confirm_delete": "この録音を削除してもよろしいですか？",
+    "edit_name_placeholder": "録音名",
+    "button_save": "保存",
+    "button_cancel": "キャンセル",
+    "button_edit_name": "名前を編集",
+    "button_download": "ダウンロード",
+    "button_delete": "削除"
+  }
+}

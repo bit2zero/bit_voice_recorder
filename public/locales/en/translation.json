@@ -1,0 +1,60 @@
+{
+  "app_name": "Bit Voice Recorder",
+  "app_tagline": "Simple and reliable voice recording",
+  "permission_prompt": {
+    "title_required": "Microphone access required",
+    "title_allow": "Please allow microphone usage",
+    "title_checking": "Checking microphone status...",
+    "error_occurred": "An error occurred:",
+    "message_denied": "To use the recording function, you need to allow microphone access.",
+    "steps": "Steps:",
+    "step1_browser_icon": "Click the microphone icon in your browser's address bar",
+    "step2_select_allow": "Select \"Allow\"",
+    "step3_reload_retry": "Reload the page and try again",
+    "message_prompt": "To start audio recording, please allow microphone usage.",
+    "message_click_button": "Click the button below to be prompted for access by your browser.",
+    "button_checking": "Checking...",
+    "button_check_settings": "Check settings",
+    "button_allow_microphone": "Allow microphone",
+    "button_retry": "Retry",
+    "troubleshooting_title": "Troubleshooting",
+    "browser_chrome": "Chrome:",
+    "browser_firefox": "Firefox:",
+    "browser_safari": "Safari:",
+    "browser_edge": "Edge:",
+    "instruction_chrome": "Click the 🔒 or 🎙️ icon on the left of the address bar",
+    "instruction_firefox": "Select \"Site Information\" from the icon on the left of the address bar",
+    "instruction_safari": "Select \"Website Settings\" from the icon on the left of the address bar",
+    "instruction_edge": "Click the 🔒 icon on the left of the address bar",
+    "or_browser_settings": "Or, change permissions for this site from your browser settings."
+  },
+  "error_messages": {
+    "aud_01_001": "Microphone access denied.",
+    "aud_01_002": "Microphone not found.",
+    "sys_05_001": "Your browser does not support audio recording.",
+    "unknown_error": "Unknown error occurred"
+  },
+  "recorder": {
+    "title": "Voice Recorder",
+    "button_record": "Record",
+    "button_resume": "Resume",
+    "button_pause": "Pause",
+    "button_stop": "Stop",
+    "status_paused": "Paused",
+    "status_recording": "Recording...",
+    "status_ready": "Ready to record"
+  },
+  "recording_list": {
+    "title": "Your Recordings",
+    "loading": "Loading recordings...",
+    "no_recordings_yet": "No recordings yet",
+    "start_recording_prompt": "Start recording to see your audio files here",
+    "confirm_delete": "Are you sure you want to delete this recording?",
+    "edit_name_placeholder": "Recording name",
+    "button_save": "Save",
+    "button_cancel": "Cancel",
+    "button_edit_name": "Edit name",
+    "button_download": "Download",
+    "button_delete": "Delete"
+  }
+}
